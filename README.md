@@ -28,6 +28,9 @@ I studied dentistry, taught myself to code, and never looked back.
 
 ---
 
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=amrmuhamedd&theme=dark&hide_border=true&short_numbers=true&hide_longest_streak=true)](https://git.io/streak-stats)
+
 ## Links
 
 - 🌐 [amrmuhmedd.com](https://amrmuhmedd.com)
